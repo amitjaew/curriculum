@@ -50,7 +50,7 @@
         company: [Gente Social Research (#link("https://somosgente.cl")[somosgente.cl])],
         dates: dates-helper(
           start-date: "Jul 2026",
-          end-date: "Present",
+          end-date: "Nov 2026",
         ),
         content: (
           "Developed and deployed backend systems for social observation and synthetic audience simulation",
@@ -137,7 +137,7 @@
         company: [Gente Social Research (#link("https://somosgente.cl")[somosgente.cl])],
         dates: dates-helper(
           start-date: "Julio 2026",
-          end-date: "Presente",
+          end-date: "Noviembre 2026",
         ),
         content: (
           "Desarrollo e instalación de sistemas de backend para solución de observación social y simulación de audiencias sintéticas.",
@@ -208,6 +208,18 @@
 
 #let projects_base = (
   eng: (
+    rameau: (
+      name: "Rameau",
+      role: "Creator",
+      dates: "2026–Present",
+      url: "app.rameau.co",
+      content: (
+        "Developed a document extraction platform with LLMs for consistent information extraction from scattered documents",
+        "Deployed in production",
+        [*Demo*: #link("https://youtu.be/-Ywa89iF_3o")[https://youtu.be/-Ywa89iF_3o]],
+        [*Tools used*: Cloudflare, Linode, Docker, FastAPI, NextJS, OpenAI SDK],
+      ),
+    ),
     companion: (
       name: "Kokoro Chat",
       role: "Fullstack Developer",
@@ -253,6 +265,18 @@
     ),
   ),
   esp: (
+    rameau: (
+      name: "Rameau",
+      role: "Creador",
+      dates: "2026–Presente",
+      url: "app.rameau.co",
+      content: (
+        "Desarrollé una plataforma de extracción con LLMs que obtiene datos consistentes de documentos dispersos",
+        "Desplegada en producción",
+        [*Demo*: #link("https://youtu.be/-Ywa89iF_3o")[https://youtu.be/-Ywa89iF_3o]],
+        [*Herramientas utilizadas*: Cloudflare, Linode, Docker, FastAPI, NextJS, OpenAI SDK],
+      ),
+    ),
     companion: (
       name: "Kokoro Chat",
       role: "Desarrollador Fullstack",
@@ -308,7 +332,7 @@
         [*Technologies*: OpenAI API, Claude Code, OpenCode, LangChain, smolagents, Apify, Svelte, FastAPI, Docker, Git, AWS],
       ),
       projects: (
-        projects_base.eng.companion,
+        projects_base.eng.rameau,
       ),
     ),
     datascience: (
@@ -317,7 +341,7 @@
         [*Technologies*: Python, SQL, Jupyter, pandas, NumPy, Matplotlib, Seaborn, Plotly, Scikit-learn, statsmodels, Web scraping, Selenium, APIs],
       ),
       projects: (
-        projects_base.eng.muneca_bielorrusa,
+        projects_base.eng.rameau,
       ),
     ),
     machine-learning: (
@@ -326,7 +350,7 @@
         [*Technologies*: Scikit-learn, PyTorch, TensorFlow, Keras, OpenCV, YOLO, pandas, NumPy, Jupyter, Langchain, Smolagents, Docker, Git, AWS],
       ),
       projects: (
-        projects_base.eng.sensoria,
+        projects_base.eng.rameau,
       ),
     ),
   ),
@@ -338,7 +362,7 @@
         [*Tecnologías*: OpenAI API, Claude Code, OpenCode, LangChain, smolagents, Apify, Svelte, FastAPI, Docker, Git, AWS],
       ),
       projects: (
-        projects_base.esp.companion,
+        projects_base.esp.rameau,
       ),
     ),
     datascience: (
@@ -347,7 +371,7 @@
         [*Tecnologías*: Python, SQL, Jupyter, pandas, NumPy, Matplotlib, Seaborn, Plotly, Scikit-learn, statsmodels, Web scraping, Selenium, APIs],
       ),
       projects: (
-        projects_base.esp.muneca_bielorrusa,
+        projects_base.esp.rameau,
       ),
     ),
     machine-learning: (
@@ -356,7 +380,7 @@
         [*Tecnologías*: Scikit-learn, PyTorch, TensorFlow, Keras, OpenCV, YOLO, pandas, NumPy, Jupyter, Langchain, Smolagents, Docker, Git, AWS],
       ),
       projects: (
-        projects_base.esp.sensoria,
+        projects_base.esp.rameau,
       ),
     ),
   ),
@@ -433,7 +457,7 @@
     #project(
       name: entry.name,
       role: entry.role,
-      // dates: entry.dates,
+      dates: entry.dates,
       url: entry.url,
     )
     #for bullet in entry.content {
